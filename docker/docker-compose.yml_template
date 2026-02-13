@@ -1,0 +1,70 @@
+# Servicio 1: aplicación backend
+
+services:
+	<NOMBRE_SERVICIO_APP>:
+	# Opción A: construir desde dockerfile
+	build: .
+
+	# Nombre de contenedor
+	container_name: <NOMBRE_CONTENEDOR_APP>
+
+	# Comando de arranque
+
+	command: <COMANDO_ARRANQUE>
+
+	# Mapeo de puerto: Puerto PC: Puerto Contenedor
+
+	ports:
+		- "<PUERTOHOST>:<PUERTOINTERNO>"
+
+	# Volumenes: "Ruta_Mi_PC:Ruta_contenedor"
+	# Espejo para editar código en vivo
+	volumes:
+		- .:<RUTA_INTERNA_APP>
+
+	# Variables de entorno para conectar la DB
+	# Nombre_dentro_del_contenedor=nombre_en_archivo_env
+
+	environment:
+	- DB_HOST=<NOMBRE_SERVICIO_DB>
+	- DB_NAME=<NOMBRE_BASE_DATOS>
+	- DB_USER=<USUARIO_DB>
+	- DB_PASSWORD=<PASSWORD_DB>
+
+	# Esperar a que la base de datos arranque antes de iniciar este servicio
+
+	depends_on:
+		- <NOMBRE_SERVICIO_DB>
+
+
+
+
+	# SERVICIO 2: BASE DATOS
+
+	<NOMBRE_SERVICIO_DB>:
+	# OPCIÓN B: Usar imagen ya hecha de Docker Hub
+	image: <NOMBRE_IMAGEN>:<VERSION>
+
+	container_name: <NOMBRE>
+
+	# Reiniciar siempre si falla o reinicias la PC
+
+	restart: always
+
+	# Variables secretas que exige la imagen oficial (Usuario/ Pass)
+	environment:
+		<VARIABLE_USUARIO_IMAGEN>: <TU_USUARIO>
+		<VARIABLE_PASSWORD_IMAGEN>:<TU_PASSWORD>
+		<VARIABLE_DB_IMAGEN>: <TU_DB>
+
+
+	# Persistencia: Guardar los datos en un volumen de Docker
+
+	volumes:
+		- <NOMBRE_VOLUMEN_DATOS>:<RUTA_INTERNA_DATOS>
+
+
+volumes:
+	<NOMBRE_VOLUMEN_DATOS>:
+
+	

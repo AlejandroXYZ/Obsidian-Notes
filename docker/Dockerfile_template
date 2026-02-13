@@ -1,0 +1,35 @@
+# Paso 1: Definir imagen base; Qué se necesita??
+
+FROM <Imagen>:<Version>-slim
+
+
+# Paso 2: DefinirVariables de Entorno(Opcional)
+# Evita que python genere .pyc y fuerza los logs a la consola
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+
+# Paso 3 Establecer directorio de trabajo
+# En qué carpeta dentro del contenedor vivirá el código??
+
+WORKDIR <RUTA_INTERNA>
+
+# paso 4: Instalar dependencias(Uso de estrategia de capas), 
+# Copiamos solo el archivo de requisitos para aprovechar la caché, si requirements.txt no cambia, Docker se salta
+# este paso al reconstruir
+
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Paso 5 Copiar el resto del código
+
+COPY . . 
+
+
+# Paso 6 (Opcional): Comando por defecto
+# Qué comando se ejecuta si no especifícas nada más
+# Suele dejarse comentado si usas docker-compose para definir el comando
+
+CMD ["<COMANDO>", "<ARGUMENTO1>", "<ARGUMENTO2>"]

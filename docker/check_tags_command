@@ -1,0 +1,1 @@
+skopeo list-tags docker://docker.io/library/{nombre_imagen}

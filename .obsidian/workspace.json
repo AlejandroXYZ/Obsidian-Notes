@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "9b7eaa477ee8072d",
+    "type": "split",
+    "children": [
+      {
+        "id": "70b60777f9a1a488",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f76c233784461d27",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fases del Desarrollo/2. Configurar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2. Configurar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e13380c62e49b2b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "54e71cb00f8ffcc2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "27fbbb0cfe75d98e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "43acb6aa83103a1a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0fe2e1cc40ac53ab",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2c5fb945adf158cc",
+    "type": "split",
+    "children": [
+      {
+        "id": "546478c67a6ffe5b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ef5d1a616852b6ad",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "2fc040da7a4b58e9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e1d928b4420eb06f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9fc99ff05f060fb9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "44b15ad7df085b06",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "f76c233784461d27",
+  "lastOpenFiles": [
+    "Fases del Desarrollo/4. Pulir.md",
+    "Fases del Desarrollo/2. Configurar.md",
+    "Fases del Desarrollo/3. Construir.md",
+    "Fases del Desarrollo/1. Diseñar.md",
+    "Pydantic/Variables de Entorno.md",
+    "Pydantic/Schemas.md",
+    "SQLalchemy/Models.md",
+    "Fases del Desarrollo/5. Desplegar.md",
+    "Sin título.md",
+    "SQLalchemy",
+    "Pydantic",
+    "Fases del Desarrollo/contexto_proyecto.txt",
+    "Fases del Desarrollo/crear_contexto.py",
+    "Fases del Desarrollo"
+  ]
+}
