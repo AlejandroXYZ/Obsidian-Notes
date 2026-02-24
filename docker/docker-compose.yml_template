@@ -25,12 +25,9 @@ services:
 	# Variables de entorno para conectar la DB
 	# Nombre_dentro_del_contenedor=nombre_en_archivo_env
 
-	environment:
-	- DB_HOST=<NOMBRE_SERVICIO_DB>
-	- DB_NAME=<NOMBRE_BASE_DATOS>
-	- DB_USER=<USUARIO_DB>
-	- DB_PASSWORD=<PASSWORD_DB>
-
+	env_file:
+	- .env
+	
 	# Esperar a que la base de datos arranque antes de iniciar este servicio
 
 	depends_on:
@@ -52,10 +49,8 @@ services:
 	restart: always
 
 	# Variables secretas que exige la imagen oficial (Usuario/ Pass)
-	environment:
-		<VARIABLE_USUARIO_IMAGEN>: <TU_USUARIO>
-		<VARIABLE_PASSWORD_IMAGEN>:<TU_PASSWORD>
-		<VARIABLE_DB_IMAGEN>: <TU_DB>
+	env_file:
+		- .env
 
 
 	# Persistencia: Guardar los datos en un volumen de Docker

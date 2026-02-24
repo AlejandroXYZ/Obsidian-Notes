@@ -1,5 +1,19 @@
 #db #sqlalchemy
 
+1. *Definir Bases y Convenciones*
+2. *Crear clases mixins*
+3. *Crear Modelos base heredando los mixins y bases*
+4. *Definir Clases Enum*
+5. *Definir ForeignKeys a los Modelos*
+6. *Definir Back_Populates*
+
+
+
+## Recomendación:
+
+Crear indices para Foreign Keys y columnas donde se usará    ` WHERE "column"`
+
+
 
 ## Definir las bases y las convenciones
 
@@ -84,5 +98,15 @@ class Post(Base, TimestampMixin):
     author: Mapped["User"] = relationship(back_populates="posts")
 
 ```
+
+
+
+
+
+### Valores permitidos
+
+    rol: Mapped[str] = mapped_column(String(8),CheckConstraint("rol IN ('cliente','admin')")
+
+
 
 
